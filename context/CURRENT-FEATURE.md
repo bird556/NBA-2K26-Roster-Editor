@@ -8,38 +8,14 @@ feature. Keep it honest — it's the single source of truth for project momentum
 
 ## 🔨 Currently In Progress
 
-**Feature:** Phase 1 — Foundation & Project Scaffolding  
-**Spec:** `context/features/phase-1-foundation.md`  
-**Started:** 2026-05-26  
-**Target:** TBD  
+**Feature:** Phase 2 — File I/O & Buffer Round-trip
+**Spec:** `context/features/phase-2-file-io.md` ← not yet written
+**Started:** TBD
+**Target:** TBD
 
 ### Active Checklist
 
-- [x] `package.json` with all dependencies
-- [x] `electron-builder.yml`
-- [x] `main.js` — Electron main process
-- [x] `preload.js` — contextBridge exposure
-- [x] `src/ui/index.html` — dark-theme shell with sidebar
-- [x] `src/ui/styles/main.css`
-- [x] `src/ui/scripts/app.js` — sidebar routing
-- [x] `src/ui/scripts/dashboard.js`
-- [x] `src/ui/scripts/players.js` — mock player table via IPC
-- [x] `src/ui/scripts/teams.js`
-- [x] `src/ui/scripts/badges.js`
-- [x] `src/ui/scripts/shoes.js`
-- [x] `src/backend/mockData.js`
-- [x] `src/backend/rosterParser.js` — stub
-- [x] `src/backend/rosterWriter.js` — stub
-- [x] `src/backend/playerEditor.js` — stub
-- [x] `src/backend/teamEditor.js` — stub
-- [x] `src/backend/badgeEditor.js` — stub
-- [x] `src/backend/shoeEditor.js` — stub
-- [x] `src/backend/fileLocator.js` — stub
-- [x] Verified: `npm run dev` opens window with no errors
-- [ ] Verified: sidebar navigation switches panels — **manual check needed**
-- [ ] Verified: Players table shows mock data from IPC (not hardcoded HTML) — **manual check needed**
-- [ ] Verified: no console errors in DevTools — **manual check needed**
-- [x] Verified: `npm run build` produces `.exe` in `dist/`
+_Spec not yet written. See `context/ROADMAP.md` Phase 2 for the planned steps._
 
 ### Session Notes
 
@@ -61,18 +37,14 @@ feature. Keep it honest — it's the single source of truth for project momentum
 
 ## ✅ Completed Features
 
-_Nothing shipped yet. History will accumulate here as phases close._
-
-<!--
-TEMPLATE — copy this block when a feature ships:
-
-### Phase N — Feature Name
-**Spec:** `context/features/filename.md`  
-**Completed:** YYYY-MM-DD  
-**Summary:** One sentence on what shipped.  
+### Phase 1 — Foundation & Scaffolding
+**Spec:** `context/features/phase-1-foundation.md`
+**Completed:** 2026-05-26
+**Summary:** Full Electron app shell with dark-theme UI, IPC plumbing, and mock player data flowing end-to-end.
 **Notes:**
-- Any gotchas, deviations from spec, or follow-up TODOs discovered during build.
--->
+- VSCode sets `ELECTRON_RUN_AS_NODE=1` in its terminal; fixed via `scripts/dev.js` launcher that strips the env var before spawning `electron.exe`. Must keep this in mind for all future Electron dev work.
+- `electron-builder.yml` icon fields left as TODO — real icon deferred to Phase 7.
+- All backend modules are stubs returning mock data; zero binary offsets guessed.
 
 ---
 

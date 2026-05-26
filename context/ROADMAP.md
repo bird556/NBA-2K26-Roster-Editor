@@ -11,7 +11,7 @@ for what has been built, what is next, and what is planned.
 
 ## Phase 1 — Foundation & Scaffolding
 **Goal:** A running Electron app shell. No real parsing. Mock data end-to-end.  
-**Status:** 🔵 In progress  
+**Status:** ✅ Done  
 **Spec:** `context/features/phase-1-foundation.md`
 
 | # | Step | Status | Notes |
@@ -45,8 +45,8 @@ for what has been built, what is next, and what is planned.
 | 1.27 | `src/backend/shoeEditor.js` stub | ✅ Done | |
 | 1.28 | `src/backend/fileLocator.js` stub | ✅ Done | |
 | 1.29 | Verify: `npm run dev` opens window, no errors | ✅ Done | scripts/dev.js launcher strips ELECTRON_RUN_AS_NODE |
-| 1.30 | Verify: sidebar navigation switches panels | 🔵 In progress | Manual verify needed |
-| 1.31 | Verify: Players table shows IPC mock data | 🔵 In progress | Manual verify needed |
+| 1.30 | Verify: sidebar navigation switches panels | ✅ Done | |
+| 1.31 | Verify: Players table shows IPC mock data | ✅ Done | |
 | 1.32 | Verify: `npm run build` produces `.exe` in `dist/` | ✅ Done | `NBA 2K26 Roster Editor Setup 0.1.0.exe` produced |
 
 ---
