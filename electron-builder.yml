@@ -1,0 +1,26 @@
+appId: com.bird556.nba2k26-roster-editor
+productName: NBA 2K26 Roster Editor
+
+directories:
+  output: dist
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  # TODO(phase-7): add installerIcon and uninstallerIcon once assets/icon.ico is created
+
+files:
+  - "**/*"
+  - "!node_modules/**"
+  - "!dist/**"
+  - "!context/**"
+  - "!*.md"
+  - "!.git/**"
+  - "!.gitignore"
+  - "!.gitattributes"

@@ -110,8 +110,44 @@ Add new channels to this table when you add them to `main.js`.
 
 1. Write a feature spec in `context/features/FEATURE_NAME.md` (use the template).
 2. Get the spec reviewed/approved before writing code.
-3. Implement backend module first, then IPC handler, then UI.
-4. Test with a dummy buffer before connecting real file I/O.
+3. **Create a feature branch** before touching any code:
+   ```bash
+   git checkout -b feature/phase-N-description
+   ```
+4. Implement backend module first, then IPC handler, then UI.
+5. Test with a dummy buffer before connecting real file I/O.
+6. **Before every commit:** run `npm run dev` and confirm no console errors.
+7. **Before merging to `main`:** run `npm run build` and confirm `.exe` is produced
+   without errors. All acceptance criteria in the phase spec must be ticked off.
+8. Merge to `main` only via a PR (or `git merge --no-ff`) — never commit directly
+   to `main`.
+
+---
+
+## Session Start Checklist (read every session)
+
+At the start of every new Claude session:
+
+- [ ] Read `CLAUDE.md` (this file).
+- [ ] Read `context/CURRENT-FEATURE.md` — note what's in progress and what's done.
+- [ ] Read `context/ROADMAP.md` — check phase/step statuses.
+- [ ] Confirm you are on the correct feature branch (`git branch`).
+- [ ] After completing any step, mark it in `context/ROADMAP.md`
+      (`⬜` → `🔵` when starting, `🔵` → `✅` when done) **and** tick the
+      checkbox in `context/CURRENT-FEATURE.md` in the same commit.
+
+---
+
+## Branch & Merge Rules
+
+| Situation | Action |
+|---|---|
+| Starting any new phase or major step | `git checkout -b feature/phase-N-description` |
+| Completing a phase | All tests pass → PR/merge → `✅` in ROADMAP.md |
+| Hotfix on a shipped phase | `git checkout -b fix/short-description` |
+| Never | Commit directly to `main` |
+
+Branch naming: `feature/phase-N-description` · `fix/short-description` · `chore/description`
 
 ---
 
