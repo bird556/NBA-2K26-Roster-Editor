@@ -24,30 +24,30 @@ for what has been built, what is next, and what is planned.
 | 1.6 | Write CODING-STANDARDS.md | ✅ Done | |
 | 1.7 | Write context/features/_TEMPLATE.md | ✅ Done | |
 | 1.8 | Write context/features/phase-1-foundation.md spec | ✅ Done | |
-| 1.9 | `package.json` with all dependencies | ⬜ | |
-| 1.10 | `electron-builder.yml` config | ⬜ | |
-| 1.11 | `main.js` — Electron main process | ⬜ | |
-| 1.12 | `preload.js` — contextBridge | ⬜ | |
-| 1.13 | `src/ui/index.html` — dark-theme shell + sidebar | ⬜ | |
-| 1.14 | `src/ui/styles/main.css` — dark theme variables | ⬜ | |
-| 1.15 | `src/ui/scripts/app.js` — sidebar routing | ⬜ | |
-| 1.16 | `src/ui/scripts/dashboard.js` | ⬜ | |
-| 1.17 | `src/ui/scripts/players.js` — mock table via IPC | ⬜ | |
-| 1.18 | `src/ui/scripts/teams.js` | ⬜ | |
-| 1.19 | `src/ui/scripts/badges.js` | ⬜ | |
-| 1.20 | `src/ui/scripts/shoes.js` | ⬜ | |
-| 1.21 | `src/backend/mockData.js` | ⬜ | |
-| 1.22 | `src/backend/rosterParser.js` stub | ⬜ | |
-| 1.23 | `src/backend/rosterWriter.js` stub | ⬜ | |
-| 1.24 | `src/backend/playerEditor.js` stub | ⬜ | |
-| 1.25 | `src/backend/teamEditor.js` stub | ⬜ | |
-| 1.26 | `src/backend/badgeEditor.js` stub | ⬜ | |
-| 1.27 | `src/backend/shoeEditor.js` stub | ⬜ | |
-| 1.28 | `src/backend/fileLocator.js` stub | ⬜ | |
-| 1.29 | Verify: `npm run dev` opens window, no errors | ⬜ | |
-| 1.30 | Verify: sidebar navigation switches panels | ⬜ | |
-| 1.31 | Verify: Players table shows IPC mock data | ⬜ | |
-| 1.32 | Verify: `npm run build` produces `.exe` in `dist/` | ⬜ | Windows only |
+| 1.9 | `package.json` with all dependencies | ✅ Done | |
+| 1.10 | `electron-builder.yml` config | ✅ Done | |
+| 1.11 | `main.js` — Electron main process | ✅ Done | |
+| 1.12 | `preload.js` — contextBridge | ✅ Done | |
+| 1.13 | `src/ui/index.html` — dark-theme shell + sidebar | ✅ Done | |
+| 1.14 | `src/ui/styles/main.css` — dark theme variables | ✅ Done | |
+| 1.15 | `src/ui/scripts/app.js` — sidebar routing | ✅ Done | |
+| 1.16 | `src/ui/scripts/dashboard.js` | ✅ Done | |
+| 1.17 | `src/ui/scripts/players.js` — mock table via IPC | ✅ Done | |
+| 1.18 | `src/ui/scripts/teams.js` | ✅ Done | |
+| 1.19 | `src/ui/scripts/badges.js` | ✅ Done | |
+| 1.20 | `src/ui/scripts/shoes.js` | ✅ Done | |
+| 1.21 | `src/backend/mockData.js` | ✅ Done | |
+| 1.22 | `src/backend/rosterParser.js` stub | ✅ Done | |
+| 1.23 | `src/backend/rosterWriter.js` stub | ✅ Done | |
+| 1.24 | `src/backend/playerEditor.js` stub | ✅ Done | |
+| 1.25 | `src/backend/teamEditor.js` stub | ✅ Done | |
+| 1.26 | `src/backend/badgeEditor.js` stub | ✅ Done | |
+| 1.27 | `src/backend/shoeEditor.js` stub | ✅ Done | |
+| 1.28 | `src/backend/fileLocator.js` stub | ✅ Done | |
+| 1.29 | Verify: `npm run dev` opens window, no errors | ✅ Done | scripts/dev.js launcher strips ELECTRON_RUN_AS_NODE |
+| 1.30 | Verify: sidebar navigation switches panels | 🔵 In progress | Manual verify needed |
+| 1.31 | Verify: Players table shows IPC mock data | 🔵 In progress | Manual verify needed |
+| 1.32 | Verify: `npm run build` produces `.exe` in `dist/` | ✅ Done | `NBA 2K26 Roster Editor Setup 0.1.0.exe` produced |
 
 ---
 

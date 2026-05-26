@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NBA 2K26 Roster Editor</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <div class="app-layout">
+
+    <nav class="sidebar">
+      <div class="sidebar-header">
+        <span class="sidebar-brand">2K26</span>
+        <span class="sidebar-title">Roster Editor</span>
+      </div>
+      <ul class="sidebar-nav">
+        <li class="sidebar-item active" data-panel="dashboard">
+          <span class="sidebar-icon">&#9632;</span>
+          Dashboard
+        </li>
+        <li class="sidebar-item" data-panel="teams">
+          <span class="sidebar-icon">&#9632;</span>
+          Teams
+        </li>
+        <li class="sidebar-item" data-panel="players">
+          <span class="sidebar-icon">&#9632;</span>
+          Players
+        </li>
+        <li class="sidebar-item" data-panel="badges">
+          <span class="sidebar-icon">&#9632;</span>
+          Badges
+        </li>
+        <li class="sidebar-item" data-panel="shoes">
+          <span class="sidebar-icon">&#9632;</span>
+          Shoes &amp; Gear
+        </li>
+      </ul>
+      <div class="sidebar-footer">
+        <div class="sidebar-item sidebar-settings" data-panel="settings">
+          <span class="sidebar-icon">&#9632;</span>
+          Settings
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-panel">
+      <div id="panel-dashboard" class="panel active"></div>
+      <div id="panel-teams"     class="panel"></div>
+      <div id="panel-players"   class="panel"></div>
+      <div id="panel-badges"    class="panel"></div>
+      <div id="panel-shoes"     class="panel"></div>
+      <div id="panel-settings"  class="panel"></div>
+    </main>
+
+  </div>
+
+  <footer class="status-bar">
+    <span id="status-file">No file loaded</span>
+    <span id="status-changes" class="status-changes"></span>
+    <span class="status-version">v0.1.0</span>
+  </footer>
+
+  <script src="scripts/app.js"></script>
+  <script src="scripts/dashboard.js"></script>
+  <script src="scripts/players.js"></script>
+  <script src="scripts/teams.js"></script>
+  <script src="scripts/badges.js"></script>
+  <script src="scripts/shoes.js"></script>
+
+</body>
+</html>
